@@ -1,0 +1,14 @@
+numpy
+Pillow
+scikit-learn
+scipy
+timm
+tqdm
+wget
+tifffile
+scikit-image
+kornia
+imageio
+tensorboard
+opencv-python
+open3d
